@@ -51,7 +51,7 @@ Carlos Gámez Ramírez: 40 aprox
 
 Debido a todos estos problemas, se ha llevado a cabo una reunión en la que el equipo en conjunto a concretado el cambio de organizacion del proyecto. Concretando así para los siguientes Sprints hasta la última entrega:
 
--Hacer un seguimiento exaustivo del tiempo empleado en el proyecto.
--Designación un proyect-manager encargado de la coordinación del proyecto, asignación de tareas y seguimiento del cumplimiento de estas.
--Firma de un documento que compromete a cada miembro del equipo a dedicar un mínimo de horas semanales al proyecto, dejando constancia de la posible expulsión ante el incumplimiento de dicho contrato.
+* -Hacer un seguimiento exaustivo del tiempo empleado en el proyecto.
+* -Designación un proyect-manager encargado de la coordinación del proyecto, asignación de tareas y seguimiento del cumplimiento de estas.
+* -Firma de un documento que compromete a cada miembro del equipo a dedicar un mínimo de horas semanales al proyecto, dejando constancia de la posible expulsión ante el incumplimiento de dicho contrato.
 
