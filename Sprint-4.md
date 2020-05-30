@@ -1,7 +1,7 @@
 Nivel de acabado al que nos presentamos: 8 puntos.
 Para la gestión del equipo tenemos una carpeta el google drive en la que se disponen todos los archivos que hemos ido generando a lo largo del desarrollo del proyecto.
 
-En cuanto a este Sprint, hemos creado un carpeta llamada Sprint 4 en la que se encuentran los dos archivos requeridos para el entregable.
+En cuanto a este Sprint, hemos creado un carpeta llamada [Sprint 4](https://drive.google.com/open?id=1TgkHK20dlyoEnFZ8jtw8WkoAVKg1SCVy) en la que se encuentran los dos archivos requeridos para el entregable.
 
 En concreto están estos dos documentos:
 
